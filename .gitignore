@@ -45,6 +45,7 @@ desktop.ini
 # Environment Variables
 backend/.env
 backend/application-local.properties
+backend/src/main/resources/application.properties
 
 # Test Files
 backend/GeminiApiTest.java
